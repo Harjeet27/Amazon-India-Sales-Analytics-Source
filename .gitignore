@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/.streamlit/
+!/.streamlit/config.toml
+!/README.md
+!/app.py
+!/examples.sql
+!/insights.py
+!/pipeline.py
+!/questions.py
+!/requirements.txt
+!/schema.sql
+!/test_project.py
+!/visuals.py
